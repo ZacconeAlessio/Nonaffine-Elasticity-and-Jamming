@@ -8,13 +8,25 @@ Eight marker centres in shear.csv and a sampled theoretical trace in printed_lin
 
 ## Compressed emulsions
 
-The 53 marker centres in emulsion.csv come from Fig. 2(c) of [Schlegel et al. (2016)](https://doi.org/10.1038/srep18724), p. 6. Original experiments by [Jorjadze, Pontani and Brujić, Phys. Rev. Lett. 110, 048302 (2013)](https://doi.org/10.1103/PhysRevLett.110.048302). Values are pressure increments in kPa versus excess coordination. The slightly negative increment is retained. The published horizontal and vertical error bars are not included.
+The 54 marker centres in emulsion.csv come from Fig. 2(c) of [Schlegel et al. (2016)](https://doi.org/10.1038/srep18724), p. 6. Original experiments by [Jorjadze, Pontani and Brujić, Phys. Rev. Lett. 110, 048302 (2013)](https://doi.org/10.1103/PhysRevLett.110.048302). Values are pressure increments in kPa versus excess coordination. The slightly negative increment is retained. The published horizontal and vertical error bars are not included.
 
 For x = Δz and r = Kcorr/α the printed Eq. (14) gives
 
 $$\Delta P=\alpha f(x),\qquad f(x)=\frac{r x^2+2x^3/3}{z_0^2}.$$
 
-With r = 1.5 as in the plotted legend and z₀ = 10.6 as stated in the paper, the unweighted fit through zero gives α = Σ(f ΔP)/Σ(f²) ≈ 2.54 kPa. This is a new fit. The caption quotes 0.17 kPa. At x = 4 these scales give about 1.51 and 0.10 kPa respectively under the same equation. The normalization difference is unresolved. Do not equate the fitted pressure scale with a directly measured modulus. The pressure example uses the reported ratio 1.5, while the modulus curves use the rounded additive correction 0.087.
+The original [emulsion study](https://arxiv.org/abs/1210.4116) gives z₀ = 10.6. For fixed r, an unweighted fit through zero gives α = Σ(f ΔP)/Σ(f²). Two different calculations are possible.
+
+| Input | r | α (kPa) | Interpretation |
+|---|---:|---:|---|
+| Printed curve, 99 uniformly spaced samples | 1.5 | 2.54 | Reconstructed scale with the legend ratio |
+| Printed curve, same samples | 1.566 | 2.50 | Sensitivity check with 18 × 0.087 from the text |
+| All 54 experimental markers | 1.5 | 2.57 | Independent unweighted refit in comparisons.svg |
+
+The caption reports 0.17 kPa. With the printed equation and legend this gives ΔP ≈ 0.101 kPa at Δz = 4, where the red curve gives about 1.507 kPa. The figure therefore supports a pressure scale of about 2.5 kPa under the printed convention. These are reconstructions, not an author correction or a recovery of the original fit settings.
+
+The previous marker extraction missed the highest point (4.4662, 2.3028 kPa) because the PDF paints its fill and stroke separately. The former 53-point result happened to round to the same value as the independent red-line reconstruction. The new extraction includes all 54 fills and samples the curve separately in emulsion_line.csv. Curve samples are not independent experimental observations.
+
+**Normalization.** Eq. (14) implies K = φ(α Δz + Kcorr) under Δz = z₀ √(φ − φc). If Kcorr denotes a constant additive offset in K itself, the integrated contribution instead equals Kcorr ln(φ/φc). Distinguish the coefficient of φ from the physical jump in K. The numerical estimates above use Eq. (14) as printed.
 
 ## Optional extraction
 
@@ -24,4 +36,4 @@ With PyMuPDF installed, run from the project root using the publisher PDFs in th
 python digitize.py /path/to/PRB2011.pdf /path/to/ScientificReports2016.pdf
 ```
 
-The extraction uses PDF point coordinates specific to these editions. A repaginated or rasterized copy needs recalibration. The script replaces the three derived CSVs. The main notebook only reads them.
+The extraction uses PDF point coordinates specific to these editions. A repaginated or rasterized copy needs recalibration. The script replaces the four derived CSVs. The main notebook only reads them.

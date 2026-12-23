@@ -28,9 +28,19 @@ def extract(prb, reports):
                    header='delta_z,G', comments='')
     with fitz.open(reports) as doc:
         paths = doc[5].get_drawings()
-        points = list(centres([p for p in paths if p['type']=='fs' and
+        points = list(centres([p for p in paths if p['type'] in ('f','fs') and len(p['items']) == 4 and
+                              all(seg[0]=='c' for seg in p['items']) and
                               443 < p['rect'].x0 < 532 and 58 < p['rect'].y0 < 128]))
-        assert len(points) == 53
+        # The uppermost marker has separate fill and stroke paths.
+        assert len(points) == 54
+        # The red curve is independent of the marker positions.
+        red = paths[172]
+        assert red['color'] == (1.,0.,0.) and len(red['items']) == 836
+        xy = np.unique([tuple(v) for seg in red['items'] for v in seg[1:]],axis=0)
+        x, y = (xy[:,0]-441.21)/19.992, (125.25-xy[:,1])/28.
+        grid = np.linspace(.05,4.95,99)
+        np.savetxt('data/emulsion_line.csv',np.c_[grid,np.interp(grid,x,y)],
+                   fmt='%.6f',delimiter=',',header='delta_z,printed_delta_P_kPa',comments='')
         data = [((x-441.21)/19.992, (125.25-y)/28.00) for x,y in points]
         np.savetxt('data/emulsion.csv', sorted(data), fmt='%.4f', delimiter=',',
                    header='delta_z,delta_P_kPa', comments='')

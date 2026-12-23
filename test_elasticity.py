@@ -16,6 +16,14 @@ class Checks(unittest.TestCase):
         with self.assertRaises(ValueError):
             theory(5.)
 
+    def test_emulsion_sources(self):
+        for name,count,expected in [('emulsion',54,2.571),('emulsion_line',99,2.539)]:
+            x,y = np.loadtxt('data/'+name+'.csv',delimiter=',',skiprows=1).T
+            self.assertEqual(len(x),count)
+            f = pressure(x,1)
+            self.assertAlmostEqual(f@y/(f@f),expected,places=3)
+        self.assertAlmostEqual(np.interp(4,x,y),1.507,places=3)
+
     def test_least_squares(self):
         x,e,L = network(36,7.5)
         k = np.linspace(.7,1.3,len(e))
