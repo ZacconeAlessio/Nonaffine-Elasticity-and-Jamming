@@ -4,7 +4,11 @@ These files contain approximate coordinates read from vector artwork, not the un
 
 ## Shear
 
-Eight marker centres in shear.csv and a sampled theoretical trace in printed_line.csv come from Fig. 1 of [Zaccone and Scossa-Romano (2011)](https://doi.org/10.1103/PhysRevB.83.184205), p. 4. Original simulation source [O’Hern et al., Phys. Rev. E 68, 011306 (2003)](https://doi.org/10.1103/PhysRevE.68.011306). Axes span 0 to 0.6 in excess coordination and 0 to 0.02 in reduced modulus. The dashed trace includes digitization effects. For a separate direct evaluation use unit diameter and stiffness and ρ = 6φ/π at φ = 0.64. This constant-density estimate need not coincide with a curve using varying packing fraction. No slope is optimized.
+Eight marker centres in shear.csv and a sampled theoretical trace in printed_line.csv come from Fig. 1 of [Zaccone and Scossa-Romano (2011)](https://doi.org/10.1103/PhysRevB.83.184205), p. 4. Original simulation source [O’Hern et al., Phys. Rev. E 68, 011306 (2003)](https://doi.org/10.1103/PhysRevE.68.011306). Axes span 0 to 0.6 in excess coordination and 0 to 0.02 in reduced modulus. The solid line follows the digitized theory trace directly. The last two samples have the same horizontal position because the printed path ends with a short vertical segment.
+
+For a separate evaluation of Eq. (17), assume monodisperse spheres with unit diameter, reference separation and stiffness. Then ρ = 6φ/π and G = φ Δz/(5π). At Δz = 0.358931, φ = 0.643 gives G ≈ 0.01469 compared with the printed endpoint near 0.01552. The paper quotes φJ ≈ 0.64 as the jamming threshold. This does not specify the density at each point above jamming.
+
+The notebook also estimates a single effective normalization by least squares through the origin on the sampled **theory line alone**, with equal weights for each distinct abscissa and the two terminal ordinates averaged. The result (about 0.683) is a diagnostic of the plotting scale. It is not a measured packing fraction, a new value of φJ or an independent prediction. No constant factor reproduces the entire path exactly. Recovering the original numerical inputs would require the underlying calculation.
 
 ## Compressed emulsions
 

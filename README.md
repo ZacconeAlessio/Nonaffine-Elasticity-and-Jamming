@@ -56,7 +56,7 @@ At exactly zero stiffness in both channels the ratios are undefined. The code re
 
 ![Digitized sphere simulation and emulsion pressure measurements](comparisons.svg)
 
-The left panel reconstructs Fig. 1 of the 2011 PRB from the published simulation markers and theoretical curve. The additional green line evaluates the analytical law with density fixed at the jamming estimate. Neither line is fitted to the markers. The right panel shows a new one-parameter fit to pressure data. See the [normalization and fit notes](data/README.md) for the distinction between the reported and recalculated scales. Pressure increments are not direct measurements of K.
+The left panel reconstructs Fig. 1 of the 2011 PRB from the published simulation markers and theoretical curve. The solid line traces the published theoretical curve. The notebook separately evaluates Eq. (17) at fixed packing fraction and checks its normalization against that trace. The simulation points play no role in the normalization check. The right panel shows a new one-parameter fit to pressure data. See the [normalization and fit notes](data/README.md) for the distinction between the reported and recalculated scales. Pressure increments are not direct measurements of K.
 
 ## Independent spring-network calculation
 

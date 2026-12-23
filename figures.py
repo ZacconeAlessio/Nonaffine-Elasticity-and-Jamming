@@ -13,10 +13,8 @@ plt.rcParams.update({'axes.spines.top':False, 'axes.spines.right':False,
 def comparisons():
     fig,ax = plt.subplots(1,2,figsize=(11,4.4),layout='constrained')
     x,y = np.loadtxt('data/shear.csv',delimiter=',',skiprows=1).T
-    t = np.linspace(0,.36,120)
-    ax[0].plot(t,theory(6+t,rho=6*.64/np.pi)['G'],color=teal,lw=2.5,label='Eq. 17 at φ = 0.64')
     tx,ty = np.loadtxt('data/printed_line.csv',delimiter=',',skiprows=1).T
-    ax[0].plot(tx,ty,'--',color=rust,lw=1.6,label='Printed theory line')
+    ax[0].plot(tx,ty,color=teal,lw=2.3,label='Theory (PRB Fig. 1, digitized)')
     ax[0].scatter(x,y,color=navy,label='O’Hern et al. (digitized)',s=30)
     ax[0].set(xlabel='Excess coordination  Δz',ylabel='G  (reduced units)',
               title='Shear of harmonic spheres',xlim=(0,.37),ylim=(0,.019))
