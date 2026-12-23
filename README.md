@@ -4,6 +4,8 @@
 
 [Open the notebook](Jamming.ipynb) · [Run in Colab](https://colab.research.google.com/github/ZacconeAlessio/Nonaffine-Elasticity-and-Jamming/blob/main/Jamming.ipynb) · [Illustrated introduction](https://zacconealessio.github.io/nonaffine-elasticity.html) · [Data and provenance](data/README.md)
 
+For isotropic three-dimensional networks of central springs, the analytical approximation gives **G = ρ κ R₀² (z − 6) / 30**. The prefactor lets you compare the magnitude of the shear modulus with simulations once the number density, spring stiffness and bond length are specified. [Compare with O’Hern et al.](comparisons.svg) using the points and theory curve digitized from [Fig. 1 of Zaccone & Scossa-Romano (2011)](https://doi.org/10.1103/PhysRevB.83.184205).
+
 ![Shear modulus, bulk modulus, bulk-to-shear ratio and Poisson ratio](moduli.svg)
 
 ## Run locally
@@ -102,3 +104,7 @@ local = fis_check(fis_atomistic, *network())
 - **Jamming and the viscosity connection** — A. Zaccone, [J. Appl. Phys. 137, 050901 (2025)](https://doi.org/10.1063/5.0245684).
 
 For reuse, cite the particular methods and original data sources used in your work. The scripts are educational implementations. They are separate from the original simulation codes.
+
+## License
+
+The [MIT license](LICENSE) covers the original code, including notebook code cells. Figures, article text, digitized datasets and third-party material are excluded. See [data provenance](data/README.md).
