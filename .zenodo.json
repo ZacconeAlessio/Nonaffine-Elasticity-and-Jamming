@@ -1,0 +1,7 @@
+{
+  "title": "Nonaffine Elasticity and Jamming",
+  "description": "Python examples of shear and bulk moduli, their ratio, Poisson's ratio, inversion symmetry and vibrational modes. Includes figure-derived comparisons with sphere simulations and compressed emulsions.",
+  "upload_type": "software",
+  "creators": [{"name": "Zaccone, Alessio", "affiliation": "University of Milan"}],
+  "keywords": ["jamming", "nonaffine elasticity", "bulk modulus", "Poisson ratio"]
+}
