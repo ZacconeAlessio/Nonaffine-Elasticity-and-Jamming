@@ -1,5 +1,7 @@
 # Nonaffine elasticity and jamming
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25582307.svg)](https://doi.org/10.5281/zenodo.25582307) · [Cite version 1.0.0](https://doi.org/10.5281/zenodo.25582308)
+
 **How can a packing lose its resistance to shear while still resisting compression?** Explore the Zaccone–Scossa-Romano prediction for the shear modulus, the role of excluded volume in the bulk modulus, and the consequences for the bulk-to-shear ratio and Poisson’s ratio.
 
 [Open the notebook](Jamming.ipynb) · [Run in Colab](https://colab.research.google.com/github/ZacconeAlessio/Nonaffine-Elasticity-and-Jamming/blob/main/Jamming.ipynb) · [Illustrated introduction](https://zacconealessio.github.io/nonaffine-elasticity.html) · [Data and provenance](data/README.md)
