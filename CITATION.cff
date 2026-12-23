@@ -3,6 +3,8 @@ title: "Nonaffine Elasticity and Jamming"
 message: "Cite this software and the specific models and datasets used. See README for the individual references."
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25582308"
+date-released: 2026-12-23
 authors:
   - family-names: Zaccone
     given-names: Alessio
