@@ -111,6 +111,12 @@ For reuse, cite the particular methods and original data sources used in your wo
 
 The [MIT license](LICENSE) covers the original code, including notebook code cells. Figures, article text, digitized datasets and third-party material are excluded. See [data provenance](data/README.md).
 
+## Explore related research software
+
+- [NALD_atomistic](https://github.com/ZacconeAlessio/NALD_atomistic) — Atomistic viscoelasticity and experimental time-scale bridging.
+- [NALD_coarse-grained](https://github.com/ZacconeAlessio/NALD_coarse-grained) — Frequency-dependent storage and loss moduli from coarse-grained models.
+- [NALD_viscosity](https://github.com/ZacconeAlessio/NALD_viscosity) — Microscopic shear viscosity and developing bulk-viscosity tools.
+
 ## Stay updated
 
 [Follow Alessio Zaccone on GitHub](https://github.com/ZacconeAlessio) for new research software, analytical models and reproducible examples in nonaffine elasticity, glass physics, rheology and jamming.
