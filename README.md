@@ -110,3 +110,7 @@ For reuse, cite the particular methods and original data sources used in your wo
 ## License
 
 The [MIT license](LICENSE) covers the original code, including notebook code cells. Figures, article text, digitized datasets and third-party material are excluded. See [data provenance](data/README.md).
+
+## Stay updated
+
+[Follow Alessio Zaccone on GitHub](https://github.com/ZacconeAlessio) for new research software, analytical models and reproducible examples in nonaffine elasticity, glass physics, rheology and jamming.
