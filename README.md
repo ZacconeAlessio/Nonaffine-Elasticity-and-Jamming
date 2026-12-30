@@ -120,3 +120,11 @@ The [MIT license](LICENSE) covers the original code, including notebook code cel
 ## Stay updated
 
 [Follow Alessio Zaccone on GitHub](https://github.com/ZacconeAlessio) for new research software, analytical models and reproducible examples in nonaffine elasticity, glass physics, rheology and jamming.
+
+## Research background and original publications
+
+- [2011 analytical shear modulus and jamming benchmarks](https://zacconealessio.github.io/paper-nonaffine-elasticity-2011.html)
+- [2025 jamming perspective](https://zacconealessio.github.io/paper-jamming-perspective-2025.html)
+- [2017 microscopic viscoelasticity and creep](https://zacconealessio.github.io/paper-viscoelasticity-2017.html)
+
+These pages provide bibliographic details, physical assumptions and links to the original journal articles.
