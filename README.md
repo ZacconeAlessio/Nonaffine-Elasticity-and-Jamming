@@ -128,3 +128,8 @@ The [MIT license](LICENSE) covers the original code, including notebook code cel
 - [2017 microscopic viscoelasticity and creep](https://zacconealessio.github.io/paper-viscoelasticity-2017.html)
 
 These pages provide bibliographic details, physical assumptions and links to the original journal articles.
+
+
+## Open-access tutorial
+
+Alessio Zaccone, [The mathematics of jamming: A tutorial](https://arxiv.org/abs/2612.50994), arXiv:2612.50994 (2026), covers the analytical prefactor, the bulk modulus, finite-size effects, viscoelasticity and creep. The [tutorial page](https://zacconealessio.github.io/paper-jamming-tutorial-2026.html) links the paper to these reproducible examples.
